@@ -1,7 +1,7 @@
 name: LastPlayerLocation
-version: '1.0.1'
+version: '1.0.2'
 main: net.withrage.lastplayerlocation.LastPlayerLocation
-api-version: '26.3'
+api-version: '26.4'
 authors: [ JustErikSK ]
 description: Records players' last known locations after they have been online for a configurable amount of time.
 folia-supported: true
